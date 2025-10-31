@@ -19,20 +19,6 @@ The ALX Listing App is a modern Airbnb clone project built with Next.js, TypeScr
 - **Styling**: TailwindCSS
 - **Linting**: ESLint
 
-## Project Structure
-alx-listing-app/
-├── components/ # Reusable React components
-│ └── common/ # Shared components (Card, Button, etc.)
-├── interfaces/ # TypeScript type definitions
-├── constants/ # Application constants and configuration
-├── pages/ # Next.js pages and routing
-├── public/ # Static assets
-│ └── assets/ # Images, icons, and other media files
-├── styles/ # Global styles and TailwindCSS imports
-└── README.md # Project documentation
-
-
-
 ## Key Features
 
 - **Reusable Components**: Modular Card and Button components
